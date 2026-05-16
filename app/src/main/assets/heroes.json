@@ -1,0 +1,7 @@
+{
+  "name": "NAMMA-KATHEY hero seed",
+  "purpose": "District-wise Karnataka hero dataset mirrored by the Kotlin seed repository for offline-first app startup.",
+  "imagePolicy": "Use public real-person image URLs where available, with graceful in-app fallback initials for missing images.",
+  "districtCount": 31,
+  "notes": "The app includes all districts and personalities requested by the product brief. Longer editorial stories can be expanded safely in this JSON without changing UI architecture."
+}

@@ -1,0 +1,366 @@
+[
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_sangolli_rayanna.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/sangolli_rayanna.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_sri_shivakumara_swamiji.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/sri_shivakumara_swamiji.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_ambigara_chowdaiah.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/ambigara_chowdaiah.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_k_chengalaraya_reddy.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/k_chengalaraya_reddy.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_shanta_devi_malwad.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/shanta_devi_malwad.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_mutnuri_krishna_rao.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/mutnuri_krishna_rao.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_general_k_s_thimayya.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/general_k_s_thimayya.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_t_r_subba_rao.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/t_r_subba_rao.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_jayadevi_tayi_ligade.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/jayadevi_tayi_ligade.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_gubbi_veeranna.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/gubbi_veeranna.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_h_s_doreswamy.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/h_s_doreswamy.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_b_rachaiah.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/b_rachaiah.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_bheemanna_khandre.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/bheemanna_khandre.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kandagal_hanumantraya.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kandagal_hanumantraya.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_p_lankesh.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/p_lankesh.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_da_ra_bendre.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/da_ra_bendre.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_maharaja_chamaraja_wadiyar_x.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/maharaja_chamaraja_wadiyar_x.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_field_marshal_k_m_cariappa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/field_marshal_k_m_cariappa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_onake_obavva.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/onake_obavva.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_karkala_gomateshwara.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/karkala_gomateshwara.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_lakshmisha.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/lakshmisha.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kempe_gowda.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kempe_gowda.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_magadi_kempegowda.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/magadi_kempegowda.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_hardekar_manjappa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/hardekar_manjappa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_putina.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/putina.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_vidyaranya.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/vidyaranya.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_akkamahadevi.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/akkamahadevi.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_mundargi_bheema_rao.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/mundargi_bheema_rao.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_m_bhaktavatsalam.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/m_bhaktavatsalam.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_siddalingaiah.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/siddalingaiah.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_pandit_taranath.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/pandit_taranath.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_n_s_hardikar.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/n_s_hardikar.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kumara_rama.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kumara_rama.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_koti_and_chennaya.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/koti_and_chennaya.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_dinakara_desai.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/dinakara_desai.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kuvempu.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kuvempu.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_g_s_shivarudrappa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/g_s_shivarudrappa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_tagaduru_ramachandra_rao.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/tagaduru_ramachandra_rao.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_baba_budan.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/baba_budan.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_karkala_madhava_rao.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/karkala_madhava_rao.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_poojya_shri_siddheshwar_swamiji.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/poojya_shri_siddheshwar_swamiji.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_mylara_mahadevappa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/mylara_mahadevappa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_shantaveri_gopalagowda.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/shantaveri_gopalagowda.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_saalumarada_thimmakka.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/saalumarada_thimmakka.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_sarvajna.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/sarvajna.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nammakathey.app-main-68:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_betageri_krishna_sharma.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/betageri_krishna_sharma.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_joladarashi_doddangouda.webp.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/joladarashi_doddangouda.webp"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_k_v_puttappa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/k_v_puttappa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_b_m_srikantaiah.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/b_m_srikantaiah.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_huilgol_narayana_rao.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/huilgol_narayana_rao.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kanakadasa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kanakadasa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_halagali_bedas.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/halagali_bedas.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_madakari_nayaka.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/madakari_nayaka.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_umabai_kundapur.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/umabai_kundapur.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_daroji_eeramma.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/daroji_eeramma.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_raja_venkatappa_nayaka.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/raja_venkatappa_nayaka.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_basavanna.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/basavanna.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_masti_venkatesha_iyengar.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/masti_venkatesha_iyengar.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_krishnadevaraya.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/krishnadevaraya.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kittur_chennamma.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kittur_chennamma.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kumaravyasa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kumaravyasa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kengal_hanumanthaiah.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kengal_hanumanthaiah.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kota_shivaram_karanth.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kota_shivaram_karanth.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_abbakkadevi.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/abbakkadevi.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_karnad_sadashiva_rao.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/karnad_sadashiva_rao.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_panchakshari_gawai.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/panchakshari_gawai.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_chennabasavanna.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/chennabasavanna.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_panje_mangesh_rao.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/panje_mangesh_rao.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_v_k_gokak.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/v_k_gokak.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_gorur_ramaswamy_iyengar.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/gorur_ramaswamy_iyengar.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_sri_balagangadharanatha_swamiji.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/sri_balagangadharanatha_swamiji.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_ranna.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/ranna.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_tekur_subramanyam.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/tekur_subramanyam.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_d_v_gundappa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/d_v_gundappa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_poornachandra_tejaswi.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/poornachandra_tejaswi.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_v_seetharamaiah.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/v_seetharamaiah.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_g_p_rajarathnam.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/g_p_rajarathnam.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_bellary_raghava.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/bellary_raghava.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_tarasu.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/tarasu.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_mailara_mahadevappa.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/mailara_mahadevappa.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_pundit_puttaraj_gawai.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/pundit_puttaraj_gawai.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_kayyara_kinhanna_rai.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/kayyara_kinhanna_rai.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_keladi_chennamma.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/keladi_chennamma.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_sir_m_visvesvaraya.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/sir_m_visvesvaraya.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_nittur_srinivasa_rau.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/nittur_srinivasa_rau.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_gangubai_hangal.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/gangubai_hangal.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_karnataka_map.png.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/karnataka_map.png"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/drawable_poojya_sharanabasaveshwara.jpg.flat",
+        "source": "com.nammakathey.app-main-68:/drawable/poojya_sharanabasaveshwara.jpg"
+    },
+    {
+        "merged": "com.nammakathey.app-debug-66:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nammakathey.app-main-68:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
